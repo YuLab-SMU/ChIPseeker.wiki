@@ -16,6 +16,6 @@ Please bare in mind that genes in negative strand encode their positions using c
 min(end(gene) - start(peak), end(gene) - end(peak))
 ```
 
-The blog post, [http://ygc.name/2014/01/14/bug-of-r-package-chippeakanno/](http://ygc.name/2014/01/14/bug-of-r-package-chippeakanno/), discuss how distance to TSS should be calculated. 
+The blog post, <http://guangchuangyu.github.io/2014/01/bug-of-r-package-chippeakanno/>, discuss how distance to TSS should be calculated. 
 
 We also compare distance to TSS reported by  `ChIPseeker`, `ChIPpeakAnno`, `Homer` and `peakAnalyzer` in the [Supplemental Data](http://bioinformatics.oxfordjournals.org/content/suppl/2015/03/11/btv145.DC1/TSS_annotation_comparision.pdf) of `ChIPseeker` [paper](http://bioinformatics.oxfordjournals.org/content/31/14/2382.abstract). 
